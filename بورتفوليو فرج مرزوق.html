@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرج مرزوق | مصمم مواقع وتطبيقات ومطور برمجيات ومسوق رقمي</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        slate: {
+                            950: '#020617',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        /* Smooth custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #10b981;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 inset-x-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo / Brand -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-indigo-600 flex items-center justify-center text-white font-extrabold text-xl shadow-lg shadow-emerald-500/20 group-hover:scale-105 transition-transform">
+                        ف
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-bold text-lg text-white leading-tight">فرج مرزوق</span>
+                        <span class="text-xs text-slate-400">Faraj Marzouq</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                    <a href="#projects" class="hover:text-emerald-400 transition-colors">معرض الأعمال</a>
+                    <a href="#services" class="hover:text-emerald-400 transition-colors">الخدمات</a>
+                    <a href="#credentials" class="hover:text-emerald-400 transition-colors">الخبرات والشهادات</a>
+                    <a href="#contact" class="hover:text-emerald-400 transition-colors">تواصل معي</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <div class="flex items-center gap-3">
+                    <a href="https://drive.google.com/drive/folders/1KwLjkJMd_WeQ1YszOcNC3asE5nHEqHZH" target="_blank" rel="noopener noreferrer"
+                       class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition-all shadow-lg shadow-emerald-500/20">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        <span>ملف Drive الكامل</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative pt-28 pb-20 md:pt-36 md:pb-28 overflow-hidden">
+            <!-- Decorative Glow -->
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-emerald-500/15 blur-[120px] rounded-full pointer-events-none"></div>
+            <div class="absolute bottom-0 right-1/4 w-[400px] h-[250px] bg-indigo-500/15 blur-[120px] rounded-full pointer-events-none"></div>
+
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative text-center">
+                <!-- Availability Badge -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-emerald-400 text-xs sm:text-sm font-medium mb-6">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span>متاح لاستلام مشاريع جديدة عبر منصات العمل الحر • غزة، فلسطين</span>
+                </div>
+
+                <!-- Headline -->
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight sm:leading-snug mb-6">
+                    أهلاً، أنا <span class="text-transparent bg-clip-text bg-gradient-to-l from-emerald-400 to-indigo-400">فرج مرزوق</span>
+                    <br class="hidden sm:block">
+                    <span class="text-2xl sm:text-4xl lg:text-5xl font-bold text-slate-200 block mt-2">مصمم مواقع وتطبيقات | مطور برمجيات ومسوق رقمي</span>
+                </h1>
+
+                <!-- Subtitle -->
+                <p class="max-w-2xl mx-auto text-base sm:text-lg text-slate-400 leading-relaxed mb-10">
+                    متخصص في بناء المواقع عالية التحويل، وتطوير تطبيقات الويب التقدمية (PWA) وأنظمة نقاط البيع والمحاسبة، بالإضافة إلى تصميم وإدارة الحملات الإعلانية المؤثرة لزيادة مبيعاتك وتحقيق نمو حقيقي لمشروعك.
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#projects"
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-base transition-all shadow-lg shadow-emerald-500/25 hover:-translate-y-0.5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                        <span>تصفح معرض الأعمال</span>
+                    </a>
+                    <a href="https://drive.google.com/drive/folders/1KwLjkJMd_WeQ1YszOcNC3asE5nHEqHZH" target="_blank" rel="noopener noreferrer"
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-white font-semibold text-base transition-all hover:-translate-y-0.5">
+                        <svg class="w-5 h-5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"></path></svg>
+                        <span>عرض الملف الكامل على Google Drive</span>
+                    </a>
+                </div>
+
+                <!-- Freelance Platforms Trust Strip -->
+                <div class="mt-14 pt-8 border-t border-slate-800/80">
+                    <p class="text-xs sm:text-sm text-slate-500 mb-4 font-medium">جاهز للتعاون الاحترافي عبر جميع منصات العمل الحر</p>
+                    <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-slate-400 text-sm font-semibold">
+                        <span class="px-3.5 py-1.5 rounded-lg bg-slate-900/70 border border-slate-800">مستقل (Mostaql)</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-slate-900/70 border border-slate-800">خمسات (Khamsat)</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-slate-900/70 border border-slate-800">Upwork</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-slate-900/70 border border-slate-800">Freelancer</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects / Portfolio Section -->
+        <section id="projects" class="py-20 bg-slate-900/40 border-y border-slate-800/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-emerald-400 font-semibold text-sm tracking-wide">الأعمال والمشاريع</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2 mb-4">معرض الأعمال</h2>
+                    <p class="text-slate-400 text-sm sm:text-base">تصفح نماذج من أعمالي المنظمة في مجلدات Google Drive، واختر القسم المناسب لمشروعك لمعاينة الملفات والتفاصيل مباشرة.</p>
+                </div>
+
+                <!-- Filter Tabs -->
+                <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10" id="filter-buttons">
+                    <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-xl text-sm font-bold transition-all bg-emerald-500 text-slate-950 shadow-md shadow-emerald-500/20">
+                        الكل
+                    </button>
+                    <button data-filter="accounting" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-slate-900 text-slate-300 border border-slate-800 hover:border-emerald-500/50 hover:text-white">
+                        تطبيقات محاسبية
+                    </button>
+                    <button data-filter="websites" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-slate-900 text-slate-300 border border-slate-800 hover:border-emerald-500/50 hover:text-white">
+                        مواقع ويب
+                    </button>
+                    <button data-filter="ads" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-slate-900 text-slate-300 border border-slate-800 hover:border-emerald-500/50 hover:text-white">
+                        فيديوهات إعلانية
+                    </button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8" id="projects-grid">
+
+                    <!-- Project 1: Tagerly -->
+                    <article class="project-card group bg-slate-900 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-emerald-500/5" data-category="accounting">
+                        <div>
+                            <div class="flex items-start justify-between gap-4 mb-5">
+                                <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                                </div>
+                                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">تطبيقات محاسبية</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors">تطبيق تاجرلي المحاسبي (Tagerly Accounting App)</h3>
+                            <p class="text-slate-400 text-sm sm:text-base leading-relaxed mb-6">
+                                تطبيق ويب تقدمي (PWA) للمحاسبة ونقاط البيع للمتاجر والصيدليات، يتميز بمسح الباركود بالكاميرا، تسعير مرن، متابعة ديون العملاء، وتقارير مبيعات يومية.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
+                            <span class="text-xs text-slate-500 font-medium">PWA • نقاط بيع • باركود</span>
+                            <a href="https://drive.google.com/drive/folders/1XFXJLZRK51AkJID7brNURKswnC7gFF1E" target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-800 hover:bg-emerald-500 text-white hover:text-slate-950 font-semibold text-sm transition-all">
+                                <span>معاينة الملفات</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Dukkani -->
+                    <article class="project-card group bg-slate-900 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-emerald-500/5" data-category="accounting">
+                        <div>
+                            <div class="flex items-start justify-between gap-4 mb-5">
+                                <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                                </div>
+                                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">تطبيقات محاسبية</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors">تطبيق دكاني المحاسبي (Dukkani Accounting App)</h3>
+                            <p class="text-slate-400 text-sm sm:text-base leading-relaxed mb-6">
+                                نظام محاسبي عملي لإدارة المبيعات اليومية والمخزون وحسابات العملاء بسهولة وسرعة.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
+                            <span class="text-xs text-slate-500 font-medium">مبيعات • مخزون • حسابات</span>
+                            <a href="https://drive.google.com/drive/folders/1AdUrzjWIBnrK08BKW7V1Yek9hKEv1H2Y" target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-800 hover:bg-emerald-500 text-white hover:text-slate-950 font-semibold text-sm transition-all">
+                                <span>معاينة الملفات</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Websites -->
+                    <article class="project-card group bg-slate-900 border border-slate-800 hover:border-indigo-500/50 rounded-2xl p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-indigo-500/5" data-category="websites">
+                        <div>
+                            <div class="flex items-start justify-between gap-4 mb-5">
+                                <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-sky-400">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+                                </div>
+                                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">مواقع ويب</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-indigo-400 transition-colors">تصميم وتطوير المواقع (Websites)</h3>
+                            <p class="text-slate-400 text-sm sm:text-base leading-relaxed mb-6">
+                                نماذج لمواقع ويب وتطبيقات مخصصة تم بناؤها وتطويرها لعملاء ومتاجر إلكترونية بتصميم متجاوب وأداء عالٍ (مثل saudiinventory.base44.app و alsaleemmotors.netlify.app و apatchicars.netlify.app).
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
+                            <span class="text-xs text-slate-500 font-medium">تصميم متجاوب • أداء عالٍ</span>
+                            <a href="https://drive.google.com/drive/folders/1-VHmquVYUpBraZKAMYtBawbgvL2mKf-g" target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-800 hover:bg-indigo-500 text-white font-semibold text-sm transition-all">
+                                <span>معاينة الملفات</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Ads Videos -->
+                    <article class="project-card group bg-slate-900 border border-slate-800 hover:border-amber-500/50 rounded-2xl p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-amber-500/5" data-category="ads">
+                        <div>
+                            <div class="flex items-start justify-between gap-4 mb-5">
+                                <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                                </div>
+                                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">فيديوهات إعلانية</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-2 group-hover:text-amber-400 transition-colors">فيديوهات إعلانية وتسويق رقمي (Ads Videos)</h3>
+                            <p class="text-slate-400 text-sm sm:text-base leading-relaxed mb-6">
+                                مجموعة من الفيديوهات الإعلانية ومواد الحملات الترويجية المصممة لجذب العملاء ورفع معدل التحويل على منصات التواصل الاجتماعي.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between">
+                            <span class="text-xs text-slate-500 font-medium">حملات ترويجية • سوشيال ميديا</span>
+                            <a href="https://drive.google.com/drive/folders/1c5JCjJ53npMyUdXLEJ_hbLDYMHMWn6Cr" target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-800 hover:bg-amber-500 text-white hover:text-slate-950 font-semibold text-sm transition-all">
+                                <span>معاينة الملفات</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-14">
+                    <span class="text-emerald-400 font-semibold text-sm tracking-wide">كيف أساعدك؟</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2 mb-4">الخدمات التي أقدمها</h2>
+                    <p class="text-slate-400 text-sm sm:text-base">حلول رقمية متكاملة تجمع بين البرمجة الاحترافية والتسويق الذكي لتحقيق أهداف مشروعك.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Service 1 -->
+                    <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 hover:border-emerald-500/40 transition-colors">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">تصميم المواقع والتطبيقات</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">بناء مواقع إلكترونية سريعة ومتجاوبة مع جميع الشاشات بواجهات مستخدم عصرية تركز على تجربة العميل.</p>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 hover:border-indigo-500/40 transition-colors">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">تطوير أنظمة نقاط البيع والمحاسبة (PWA)</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">تطوير تطبيقات ويب تقدمية لإدارة المبيعات والمخزون والديون والباركود بسهولة من الجوال أو الحاسوب.</p>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 hover:border-sky-500/40 transition-colors">
+                        <div class="w-12 h-12 rounded-xl bg-sky-500/10 text-sky-400 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">التسويق الرقمي وإدارة الحملات الإعلانية</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">تخطيط وإدارة حملات إعلانية مدفوعة على منصات التواصل الاجتماعي للوصول إلى الجمهور المستهدف ورفع المبيعات.</p>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 hover:border-amber-500/40 transition-colors">
+                        <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">إنتاج المحتوى الإعلاني</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">تصميم فيديوهات إعلانية ومواد ترويجية جذابة مخصصة لمنصات التواصل الاجتماعي لزيادة التفاعل ومعدل التحويل.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Credentials & Skills Section -->
+        <section id="credentials" class="py-20 bg-slate-900/40 border-y border-slate-800/80">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-indigo-400 font-semibold text-sm tracking-wide">المؤهلات والمهارات</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2 mb-4">الخبرات والشهادات</h2>
+                    <p class="text-slate-400 text-sm sm:text-base">مزيج متوازن بين الشهادات المعتمدة والخبرة العملية المباشرة في تطوير الويب والتجارة الإلكترونية.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Credential 1 -->
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white text-base mb-1">شهادات التسويق الرقمي</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">شهادات متخصصة في التسويق عبر منصات التواصل الاجتماعي Facebook Social Media Marketing (Coursera) والتسويق الرقمي.</p>
+                        </div>
+                    </div>
+
+                    <!-- Credential 2 -->
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white text-base mb-1">خبرة في التجارة الإلكترونية</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">خبرة عملية في إدارة المتاجر الإلكترونية وتحسين المبيعات عبر المنصات العالمية مثل eBay و Etsy و Shopify.</p>
+                        </div>
+                    </div>
+
+                    <!-- Credential 3 -->
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-xl bg-sky-500/10 text-sky-400 flex items-center justify-center shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-white text-base mb-1">تطوير ونشر تطبيقات الويب</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">خبرة متكاملة في تطوير تطبيقات الويب المتكاملة (Full-stack) وتطبيقات PWA ونشرها بأداء عالٍ واستقرار ممتاز.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact / Freelance CTA Section -->
+        <section id="contact" class="py-20">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="relative overflow-hidden bg-gradient-to-br from-slate-900 via-slate-900 to-indigo-950/60 border border-slate-800 rounded-3xl p-8 sm:p-12 text-center shadow-2xl">
+                    <div class="absolute -top-24 -right-24 w-60 h-60 bg-emerald-500/15 blur-3xl rounded-full pointer-events-none"></div>
+                    <h2 class="text-2xl sm:text-4xl font-bold text-white mb-4">هل لديك مشروع تريد تنفيذه باحترافية؟</h2>
+                    <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto leading-relaxed mb-8">
+                        يسعدني تواصلك معي عبر منصة العمل الحر المفضلة لديك (مستقل، خمسات، Upwork، أو Freelancer) لمناقشة تفاصيل مشروعك، كما يمكنك تصفح جميع أعمالي في مجلد Google Drive الكامل.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="https://drive.google.com/drive/folders/1KwLjkJMd_WeQ1YszOcNC3asE5nHEqHZH" target="_blank" rel="noopener noreferrer"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-base transition-all shadow-lg shadow-emerald-500/20">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"></path></svg>
+                            <span>فتح البورتفوليو الكامل على Drive</span>
+                        </a>
+                        <a href="#projects"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold text-base transition-all">
+                            <span>العودة للأعمال</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800/80 bg-slate-950 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500">
+            <p>© <span id="year">2026</span> جميع الحقوق محفوظة لـ <strong class="text-slate-300">فرج مرزوق (Faraj Marzouq)</strong> • غزة، فلسطين</p>
+            <a href="https://drive.google.com/drive/folders/1KwLjkJMd_WeQ1YszOcNC3asE5nHEqHZH" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 transition-colors">
+                مجلد الأعمال على Google Drive
+            </a>
+        </div>
+    </footer>
+
+    <!-- Filter & Utility Script -->
+    <script>
+        // Set current year automatically
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Portfolio Filtering Logic
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const filter = button.getAttribute('data-filter');
+
+                // Update active button styles
+                filterButtons.forEach(btn => {
+                    btn.classList.remove('bg-emerald-500', 'text-slate-950', 'shadow-md', 'shadow-emerald-500/20', 'font-bold');
+                    btn.classList.add('bg-slate-900', 'text-slate-300', 'border', 'border-slate-800', 'font-semibold');
+                });
+                button.classList.remove('bg-slate-900', 'text-slate-300', 'border', 'border-slate-800', 'font-semibold');
+                button.classList.add('bg-emerald-500', 'text-slate-950', 'shadow-md', 'shadow-emerald-500/20', 'font-bold');
+
+                // Show/hide project cards
+                projectCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    if (filter === 'all' || category === filter) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
